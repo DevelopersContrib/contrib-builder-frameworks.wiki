@@ -1,0 +1,1 @@
+These are the frameworks that are built on the VNOC platform. VNOC is our SAAS platform for domains.
